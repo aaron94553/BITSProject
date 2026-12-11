@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "mySql": "server=localhost;port=3306;database=bits;user=root;password=YOUR PASSWORD HERE"
+  }
+}

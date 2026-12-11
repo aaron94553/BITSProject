@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BitsEFClasses/BitsEFClasses.csproj" Id="e721d6b9-793a-4ffc-9f38-c51a2fedc67a" />
+  <Project Path="BitsTests/BitsTests.csproj" Id="2cb4e931-b02d-47af-aac1-866fc21529e0" />
+</Solution>
