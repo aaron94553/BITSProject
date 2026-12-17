@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Add to Inventory</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Blue bar across the top -->
+    <header>
+        <h1>Brewery Inventory Tracking System</h1>
+        <p>Logged in as Brewce - <a href="#">Logout</a></p>
+    </header>
+
+    <div class="page">
+        <!-- Left menu -->
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Pub</a>
+            <a href="#">Sales</a>
+            <a href="#">Brew</a>
+            <a href="#" class="sub current">Ingredients</a>
+            <a href="#" class="sub">Containers</a>
+            <a href="#" class="sub">Recipes</a>
+            <a href="#" class="sub">Brew Product</a>
+            <a href="#" class="sub">Brewing Now</a>
+            <a href="#" class="sub">Product Inventory</a>
+            <a href="#">Admin</a>
+            <a href="#" class="sub">Manage Employees</a>
+            <a href="#" class="sub">Manage Data</a>
+        </nav>
+
+        <main>
+            <p class="breadcrumb"><a href="#">Brew</a> &gt; <a href="#">Ingredients</a> &gt; Add to Inventory</p>
+            <h2>Add to Inventory</h2>
+            <p>Record ingredients received from a supplier delivery. Saving adds the quantity to the ingredient's on-hand inventory.</p>
+
+            <!-- Confirmation message (sample text) -->
+            <p class="message">Saved: 0.75 KG of Sterling added. New on-hand amount: 0.75 KG.</p>
+
+            <!-- Form box -->
+            <form class="card">
+                <div class="row">
+                    <div class="field">
+                        <label for="ingredient">Ingredient <span class="star">*</span></label>
+                        <select id="ingredient" required>
+                            <option selected>Sterling - Hop</option>
+                            <option>Mosaic - Hop</option>
+                            <option>Amarillo - Hop</option>
+                        </select>
+                        <small>On hand: 0.75 KG - Reorder point: 0.2 KG</small>
+                    </div>
+                    <div class="field">
+                        <label for="supplier">Supplier</label>
+                        <select id="supplier">
+                            <option value="">No supplier</option>
+                            <option selected>Yakima Valley Hops</option>
+                            <option>Hop Farm</option>
+                        </select>
+                        <small>Last bought from Yakima Valley Hops at $2.50/KG</small>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="field">
+                        <label for="received">Received Date <span class="star">*</span></label>
+                        <input type="date" id="received" value="2026-12-06" required>
+                    </div>
+                    <div class="field">
+                        <label for="quantity">Quantity <span class="star">*</span></label>
+                        <input type="number" id="quantity" min="0.01" step="0.01" required>
+                    </div>
+                    <div class="field">
+                        <label for="unit">Unit <span class="star">*</span></label>
+                        <select id="unit" required>
+                            <option>KG</option>
+                            <option>LBS</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="cost">Cost Per Unit ($) <span class="star">*</span></label>
+                        <input type="number" id="cost" min="0" step="0.01" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="save">Save</button>
+                <button type="reset">Clear</button>
+            </form>
+
+            <!-- Table box -->
+            <section class="card">
+                <h3>Received Today</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ingredient</th>
+                            <th>Supplier</th>
+                            <th>Quantity</th>
+                            <th>Cost Per Unit</th>
+                            <th>Received</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Sterling</td>
+                            <td>Yakima Valley Hops</td>
+                            <td>0.75 KG</td>
+                            <td>$2.50</td>
+                            <td>12/06/26</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

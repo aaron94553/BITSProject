@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+/* Blue bar across the top */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    background: #4a86e8;
+    color: white;
+}
+
+header h1,
+header p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+header a {
+    color: #0000ee;
+}
+
+/* Puts the menu and the main area side by side */
+.page {
+    display: flex;
+    min-height: calc(100vh - 48px);
+}
+
+/* Left menu */
+nav {
+    width: 210px;
+    flex-shrink: 0;
+    padding-top: 12px;
+    background: white;
+}
+
+nav a {
+    display: block;
+    padding: 9px;
+    border: 3px solid transparent;
+    color: black;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #e8effc;
+}
+
+nav .sub {
+    padding-left: 48px;
+}
+
+nav .current {
+    border-color: blue;
+}
+
+/* Main area */
+main {
+    flex: 1;
+    padding: 12px 24px;
+    background: #c9daf8;
+}
+
+main h2 {
+    font-weight: normal;
+}
+
+.breadcrumb {
+    font-size: 13px;
+}
+
+.message {
+    max-width: 900px;
+    padding: 10px 16px;
+    border: 1px solid #38761d;
+    border-radius: 8px;
+    background: #d9ead3;
+}
+
+/* Rounded boxes around the form and the table */
+.card {
+    max-width: 900px;
+    margin-bottom: 16px;
+    padding: 28px 36px;
+    border: 1px solid #9fc5e8;
+    border-radius: 40px;
+    background: #cfe2f3;
+}
+
+.card h3 {
+    margin-top: 0;
+    font-weight: normal;
+}
+
+/* Form */
+.row {
+    display: flex;
+    gap: 32px;
+    margin-bottom: 20px;
+}
+
+.field {
+    flex: 1;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.star {
+    color: red;
+}
+
+input,
+select {
+    width: 100%;
+    height: 36px;
+    padding: 0 10px;
+    border: 1px solid black;
+    border-radius: 6px;
+    background: transparent;
+    font-size: 16px;
+}
+
+button {
+    padding: 8px 24px;
+    border: 1px solid black;
+    border-radius: 6px;
+    background: transparent;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.save {
+    margin-right: 12px;
+    border-color: #4a86e8;
+    background: #4a86e8;
+    color: white;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #999;
+    text-align: left;
+}
+
+th {
+    color: #555;
+    font-weight: normal;
+}
